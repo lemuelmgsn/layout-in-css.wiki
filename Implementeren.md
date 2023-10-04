@@ -1,0 +1,1 @@
+Ik heb met alle lay-outs grid-template-area gebruikt, hiermee kon ik gemakkelijk bepalen waar de header/nav/main/footer op de lay-out hoort te staan. Wat heel goed ging was het snel begrijpen van grid-template-area, wat minder goed ging was het zelf coderen van de eerste lay-out omdat ik nog niet wist dat je de header/nav/main/footer een grid-area moest geven. 
