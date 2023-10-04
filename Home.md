@@ -2,23 +2,23 @@
 
  ## Lay-out-1 
 
-![d3935771-ed9e-41fc-b4af-8044feb67a1c](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/12201b9e-c5b3-43eb-8083-be7860f1274f)
+![7ab3cbde-4770-4bee-9ca7-b6dafc38c232](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/15a7061f-5769-4739-8365-c939dd7f0b07)
 
  ## Lay-out-2
 
-![e06f3bbd-734c-4699-8dce-68b6cfb0da51](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/277e4c24-17f1-4899-92fc-1f385df7798c)
+![ded53e31-834f-4584-9546-b6cbb24cfae0](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/cfae1ec4-7c02-4666-ac37-9d37d3edd3e2)
 
 ## Lay-out-3 & 4
 
-![c7647be7-f040-45c3-95be-f4ff676b7b26](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/11152cdd-7cbf-40aa-8e4f-0c9d5249be52)
+![afcc2d56-63ae-4d93-8b72-c8daaf409d0a](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/7d39e6ca-c91f-4a1a-8555-6e1f6d003708)
 
 ## Lay-out-5 & 6
 
-![59d5d12d-b3d9-4b70-a66e-6b4f2134488c](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/bbd83365-b0cf-4427-8003-539d04d9b1ff)
+![dddf578a-3d7c-4c93-af23-5116a491144c](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/8241884c-3b10-4350-a6c6-912b0c99cd83)
 
 ## Lay-out-7 & 8 & 9
 
-![9650d610-1901-4f19-ab7f-fd63c167582e](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/c4a19e4a-fa6b-4425-bfef-d32e6cc7049c)
+![848ca47c-3a39-4cc5-95b9-6df2b0276032](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/54ea4e19-201f-4f67-88ec-6ec41738924f)
 
 
 
