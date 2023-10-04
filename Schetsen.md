@@ -1,5 +1,3 @@
-# Lay-out-Schetsen
-
  ## Lay-out-1 
 
 ![7ab3cbde-4770-4bee-9ca7-b6dafc38c232](https://github.com/lemuelmgsn/layout-in-css/assets/144004180/15a7061f-5769-4739-8365-c939dd7f0b07)
